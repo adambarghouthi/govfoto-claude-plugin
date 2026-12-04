@@ -30,8 +30,8 @@ government service.
 
 The plugin sends the document you choose and the photo you give it to
 govfoto.com, and nothing else. There the photo is measured and kept as a
-checked photo for the time our privacy page states:
-https://govfoto.com/privacy. There is no sign-in.
+checked photo for the time our privacy page states
+(https://govfoto.com/privacy). There is no sign-in.
 
 ## Support
 
