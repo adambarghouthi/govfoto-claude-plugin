@@ -1,13 +1,14 @@
 {
   "name": "govfoto",
   "displayName": "Govfoto",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Govfoto makes ID and visa photos from a photo taken at home, for Canadian and US documents.",
   "author": {
     "name": "Govfoto",
     "url": "https://govfoto.com/"
   },
   "homepage": "https://govfoto.com/",
+  "icon": "./icon.png",
   "privacyPolicyUrl": "https://govfoto.com/privacy",
   "termsOfServiceUrl": "https://govfoto.com/terms",
   "supportUrl": "https://govfoto.com/refunds",
